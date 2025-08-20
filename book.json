@@ -1,0 +1,1 @@
+[{"title": "Python", "author": "Banna", "book_id": 1, "genre": "Programming", "price": 450.0, "quantity_in_stock": 40}, {"title": "PHP", "author": "Banna", "book_id": 2, "genre": "programming", "price": 330.0, "quantity_in_stock": 20}]
